@@ -44,5 +44,3 @@ export const NON_FOLDER_FILE_TYPES_MAP = new Map([
     ['drawingType', ['dwg', 'dxf']],
     ['threedType', ['obj', 'fbx', 'stl', 'amf', 'iges']],
 ]);
-
-export const NON_FOLDER_FILE_TYPES = Array.from(NON_FOLDER_FILE_TYPES_MAP.keys());

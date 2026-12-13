@@ -2,7 +2,7 @@ import * as React from 'react';
 import { mount } from 'enzyme';
 import sinon from 'sinon';
 
-import { FormInput } from '..';
+import FormInput from '../FormInput';
 import { FormContext } from '../FormContext';
 
 const sandbox = sinon.sandbox.create();

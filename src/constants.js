@@ -78,14 +78,12 @@ export const ACCESS_COMPANY: 'company' = 'company';
 /* ----------------------- Headers -------------------------- */
 export const HEADER_ACCEPT = 'Accept';
 export const HEADER_CONTENT_TYPE = 'Content-Type';
-export const HEADER_RETRY_AFTER = 'Retry-After';
 export const HEADER_CLIENT_NAME = 'X-Box-Client-Name';
 export const HEADER_CLIENT_VERSION = 'X-Box-Client-Version';
 export const HEADER_ACCEPT_LANGUAGE = 'Accept-Language';
 export const HEADER_BOX_VERSION = 'box-version';
 
 /* ------------------ Metadata ---------------------- */
-export const KEY_CLASSIFICATION_TYPE = 'Box__Security__Classification__Key';
 export const METADATA_TEMPLATE_ARCHIVE = 'archivedItemTemplate';
 export const METADATA_TEMPLATE_CLASSIFICATION = 'securityClassification-6VMVochwUWo';
 export const METADATA_TEMPLATE_SKILLS = 'boxSkillsCards';
@@ -133,10 +131,6 @@ export const FIELD_ALLOWED_SHARED_LINK_ACCESS_LEVELS = 'allowed_shared_link_acce
 export const FIELD_SHARED_LINK_PERMISSION_OPTIONS: 'shared_link_permission_options' = 'shared_link_permission_options';
 export const FIELD_HAS_COLLABORATIONS = 'has_collaborations';
 export const FIELD_IS_EXTERNALLY_OWNED = 'is_externally_owned';
-export const FIELD_TOTAL_COUNT = 'total_count';
-export const FIELD_ENTRIES = 'entries';
-export const FIELD_DOWNLOAD_URL = 'download_url';
-export const FIELD_ACCESS = 'access';
 export const FIELD_URL = 'url';
 export const FIELD_CREATED_BY = 'created_by';
 export const FIELD_MODIFIED_BY = 'modified_by';
@@ -157,11 +151,8 @@ export const FIELD_VERSION_NUMBER = 'version_number';
 export const FIELD_METADATA = 'metadata';
 export const FIELD_METADATA_ARCHIVE = `${FIELD_METADATA}.${METADATA_SCOPE_GLOBAL}.${METADATA_TEMPLATE_ARCHIVE}`;
 export const FIELD_METADATA_SKILLS = `${FIELD_METADATA}.${METADATA_SCOPE_GLOBAL}.${METADATA_TEMPLATE_SKILLS}`;
-export const FIELD_METADATA_PROPERTIES = `${FIELD_METADATA}.${METADATA_SCOPE_GLOBAL}.${METADATA_TEMPLATE_PROPERTIES}`;
-export const FIELD_METADATA_CLASSIFICATION = `${FIELD_METADATA}.${METADATA_SCOPE_ENTERPRISE}.${METADATA_TEMPLATE_CLASSIFICATION}`;
 export const FIELD_DUE_AT = 'due_at';
 export const FIELD_TASK_ASSIGNMENT_COLLECTION = 'task_assignment_collection';
-export const FIELD_TASK_COLLABORATOR_COLLECTION = 'task_collaborator_collection';
 export const FIELD_IS_COMPLETED = 'is_completed';
 export const FIELD_MESSAGE = 'message';
 export const FIELD_TAGGED_MESSAGE = 'tagged_message';
@@ -182,16 +173,7 @@ export const FIELD_LOGIN: 'login' = 'login';
 
 /* ----------------------- Item-Prefixed Fields for MD Query API --------------------------- */
 const ITEM_PREFIX = 'item.';
-export const FIELD_ITEM_TYPE = `${ITEM_PREFIX}${FIELD_TYPE}`;
 export const FIELD_ITEM_NAME = `${ITEM_PREFIX}${FIELD_NAME}`;
-export const FIELD_ITEM_DESCRIPTION = `${ITEM_PREFIX}${FIELD_DESCRIPTION}`;
-export const FIELD_ITEM_EXTENSION = `${ITEM_PREFIX}${FIELD_EXTENSION}`;
-export const FIELD_ITEM_OWNED_BY = `${ITEM_PREFIX}${FIELD_OWNED_BY}`;
-export const FIELD_ITEM_CREATED_AT = `${ITEM_PREFIX}${FIELD_CREATED_AT}`;
-export const FIELD_ITEM_MODIFIED_AT = `${ITEM_PREFIX}${FIELD_MODIFIED_AT}`;
-export const FIELD_ITEM_CONTENT_CREATED_AT = `${ITEM_PREFIX}${FIELD_CONTENT_CREATED_AT}`;
-export const FIELD_ITEM_CONTENT_MODIFIED_AT = `${ITEM_PREFIX}${FIELD_CONTENT_MODIFIED_AT}`;
-export const FIELD_ITEM_QUICK_SEARCH_CONTENT = `${ITEM_PREFIX}quick_search_content`;
 
 /* ----------------------- Permissions --------------------------- */
 export const PERMISSION_CAN_COMMENT = 'can_comment';
@@ -202,7 +184,6 @@ export const PERMISSION_CAN_EDIT = 'can_edit';
 export const PERMISSION_CAN_PREVIEW = 'can_preview';
 export const PERMISSION_CAN_RENAME = 'can_rename';
 export const PERMISSION_CAN_RESOLVE = 'can_resolve';
-export const PERMISSION_CAN_SET_SHARE_ACCESS = 'can_set_share_access';
 export const PERMISSION_CAN_SHARE = 'can_share';
 export const PERMISSION_CAN_UPLOAD = 'can_upload';
 export const PERMISSION_CAN_VIEW_ANNOTATIONS = 'can_view_annotations';
@@ -218,7 +199,6 @@ export const DELIMITER_CARET: 'caret' = 'caret';
 /* ---------------------- Defaults -------------------------- */
 export const DEFAULT_PREVIEW_VERSION = '3.79.0';
 export const DEFAULT_LOCALE = 'en-US';
-export const DEFAULT_PATH_STATIC = 'platform/elements';
 export const DEFAULT_PATH_STATIC_PREVIEW = 'platform/preview';
 export const DEFAULT_HOSTNAME_API = 'https://api.box.com';
 export const DEFAULT_HOSTNAME_STATIC = 'https://cdn01.boxcdn.net';
@@ -295,7 +275,6 @@ export const ERROR_CODE_FETCH_FILE = 'fetch_file_error';
 export const ERROR_CODE_FETCH_FILE_DUE_TO_POLICY = 'forbidden_by_policy';
 export const ERROR_CODE_FETCH_FOLDER = 'fetch_folder_error';
 export const ERROR_CODE_FETCH_WEBLINK = 'fetch_weblink_error';
-export const ERROR_CODE_FETCH_CLASSIFICATION = 'fetch_classification_error';
 export const ERROR_CODE_FETCH_COMMENT = 'fetch_comment_error';
 export const ERROR_CODE_FETCH_COMMENTS = 'fetch_comments_error';
 export const ERROR_CODE_FETCH_REPLIES = 'fetch_replies_error';
@@ -305,7 +284,6 @@ export const ERROR_CODE_FETCH_TASKS = 'fetch_tasks_error';
 export const ERROR_CODE_FETCH_CURRENT_USER = 'fetch_current_user_error';
 export const ERROR_CODE_FETCH_ENTERPRISE_GROUPS: 'fetch_enterprise_groups_error' = 'fetch_enterprise_groups_error';
 export const ERROR_CODE_FETCH_ENTERPRISE_USERS: 'fetch_enterprise_users_error' = 'fetch_enterprise_users_error';
-export const ERROR_CODE_FETCH_TASK_ASSIGNMENT = 'fetch_task_assignment_error';
 export const ERROR_CODE_FETCH_TASK_COLLABORATOR = 'fetch_task_collaborator_error';
 export const ERROR_CODE_FETCH_INTEGRATIONS = 'fetch_integrations_error';
 export const ERROR_CODE_FETCH_METADATA = 'fetch_metadata_error';
@@ -326,7 +304,6 @@ export const ERROR_CODE_CREATE_COMMENT = 'create_comment_error';
 export const ERROR_CODE_CREATE_REPLY = 'create_reply_error';
 export const ERROR_CODE_CREATE_TASK = 'create_task_error';
 export const ERROR_CODE_CREATE_TASK_LINK = 'create_task_link_error';
-export const ERROR_CODE_CREATE_TASK_ASSIGNMENT = 'create_task_assignment_error';
 export const ERROR_CODE_CREATE_TASK_COLLABORATOR = 'create_task_collaborator_error';
 export const ERROR_CODE_CREATE_FOLDER = 'create_folder_error';
 export const ERROR_CODE_CREATE_METADATA = 'create_metadata_error';
@@ -336,7 +313,6 @@ export const ERROR_CODE_DELETE_ANNOTATION = 'delete_annotation_error';
 export const ERROR_CODE_EDIT_ANNOTATION = 'edit_annotation_error';
 export const ERROR_CODE_DELETE_COMMENT = 'delete_comment_error';
 export const ERROR_CODE_DELETE_TASK = 'delete_task_error';
-export const ERROR_CODE_DELETE_TASK_ASSIGNMENT = 'delete_task_assignment_error';
 export const ERROR_CODE_DELETE_TASK_COLLABORATOR = 'delete_task_collaborator_error';
 export const ERROR_CODE_DELETE_ITEM = 'delete_item_error';
 export const ERROR_CODE_DELETE_METADATA = 'delete_metadata_error';
@@ -345,7 +321,6 @@ export const ERROR_CODE_GROUP_EXCEEDS_LIMIT = 'group_exceeds_limit';
 export const ERROR_CODE_PROMOTE_VERSION = 'promote_version_error';
 export const ERROR_CODE_RESTORE_VERSION = 'restore_version_error';
 export const ERROR_CODE_UPDATE_TASK = 'update_task_error';
-export const ERROR_CODE_UPDATE_TASK_ASSIGNMENT = 'update_task_assignment_error';
 export const ERROR_CODE_UPDATE_TASK_COLLABORATOR = 'update_task_collaborator_error';
 export const ERROR_CODE_UPDATE_COMMENT = 'update_comment_error';
 export const ERROR_CODE_UPDATE_SKILLS = 'update_skills_error';
@@ -354,8 +329,6 @@ export const ERROR_CODE_UPDATE_METADATA_TEMPLATE = 'update_metadata_template_err
 export const ERROR_CODE_GET_DOWNLOAD_URL = 'get_download_url_error';
 export const ERROR_CODE_RENAME_ITEM = 'rename_item_error';
 export const ERROR_CODE_SHARE_ITEM = 'share_item_error';
-export const ERROR_CODE_SET_FILE_DESCRIPTION = 'set_file_description_error';
-export const ERROR_CODE_UPLOAD = 'upload_error';
 export const ERROR_CODE_UNEXPECTED_EXCEPTION = 'unexpected_exception_error';
 export const ERROR_CODE_SEARCH = 'search_error';
 export const ERROR_CODE_METADATA_QUERY = 'metadata_query_error';
@@ -376,8 +349,6 @@ export const ORIGIN_METADATA_SIDEBAR_REDESIGN: 'metadata_sidebar_redesign' = 'me
 export const ORIGIN_SKILLS_SIDEBAR: 'skills_sidebar' = 'skills_sidebar';
 export const ORIGIN_VERSIONS_SIDEBAR: 'versions_sidebar' = 'versions_sidebar';
 export const ORIGIN_PREVIEW: 'preview' = 'preview';
-export const ORIGIN_PREVIEW_SIDEBAR: 'preview_sidebar' = 'preview_sidebar';
-export const ORIGIN_CONTENT_EXPLORER: 'content_explorer' = 'content_explorer';
 export const ORIGIN_OPEN_WITH: 'open_with' = 'open_with';
 
 /* ------------------ Metric Types ---------------------- */
@@ -403,7 +374,6 @@ export const DEFAULT_RETRY_DELAY_MS = 3000;
 export const MS_IN_S = 1000;
 
 /* ------------------ Colors ---------------------- */
-export const COLOR_RED = '#c82341';
 export const COLOR_999 = '#999';
 export const COLOR_WHITE = '#fff';
 
@@ -445,8 +415,6 @@ export const X_REP_HINT_HEADER_DIMENSIONS_DEFAULT = `[jpg?dimensions=${X_REP_HIN
 
 /* ------------------ Representations Response ---------- */
 export const REPRESENTATIONS_RESPONSE_ERROR: 'error' = 'error';
-export const REPRESENTATIONS_RESPONSE_NONE: 'none' = 'none';
-export const REPRESENTATIONS_RESPONSE_PENDING: 'pending' = 'pending';
 export const REPRESENTATIONS_RESPONSE_SUCCESS: 'success' = 'success';
 export const REPRESENTATIONS_RESPONSE_VIEWABLE: 'viewable' = 'viewable';
 
@@ -471,7 +439,6 @@ export const HTTP_OPTIONS: 'OPTIONS' = 'OPTIONS';
 export const HTTP_HEAD: 'HEAD' = 'HEAD';
 
 /* ------------------ HTTP Codes  ---------------------- */
-export const HTTP_STATUS_CODE_BAD_REQUEST: 400 = 400;
 export const HTTP_STATUS_CODE_UNAUTHORIZED: 401 = 401;
 export const HTTP_STATUS_CODE_FORBIDDEN: 403 = 403;
 export const HTTP_STATUS_CODE_NOT_FOUND: 404 = 404;

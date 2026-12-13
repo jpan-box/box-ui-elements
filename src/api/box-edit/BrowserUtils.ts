@@ -28,10 +28,6 @@ const BROWSER_CONSTANTS = {
     SAFARI: 'Safari',
     IE: 'Explorer',
 };
-const MIN_FOLDER_UPLOAD_CHROME = '21';
-const MIN_FOLDER_UPLOAD_EDGE = '14';
-const MIN_FOLDER_UPLOAD_FIREFOX = '50';
-const MIN_FOLDER_UPLOAD_SAFARI = '11.1';
 
 const BROWSER_DATA: Array<BrowserDataEntry> = [
     {
@@ -271,13 +267,6 @@ class BrowserUtils {
 const BrowserInstance = new BrowserUtils();
 
 // for testing only
-export {
-    BrowserUtils,
-    BROWSER_CONSTANTS,
-    MIN_FOLDER_UPLOAD_CHROME,
-    MIN_FOLDER_UPLOAD_EDGE,
-    MIN_FOLDER_UPLOAD_FIREFOX,
-    MIN_FOLDER_UPLOAD_SAFARI,
-};
+export { BrowserUtils, BROWSER_CONSTANTS };
 // export as a singleton
 export default BrowserInstance;

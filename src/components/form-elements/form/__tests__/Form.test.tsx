@@ -3,7 +3,7 @@ import { mount, shallow } from 'enzyme';
 import noop from 'lodash/noop';
 import sinon from 'sinon';
 
-import Form from '..';
+import Form from '../Form';
 
 const sandbox = sinon.sandbox.create();
 

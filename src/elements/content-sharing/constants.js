@@ -81,8 +81,6 @@ export const API_TO_USM_CLASSIFICATION_COLORS_MAP = {
 };
 
 export const OTP_MODE_ALLOWLIST = 'allowlist';
-export const OTP_MODE_NONE = 'none';
-export const OTP_MODE_OPEN = 'open';
 
 export const ANYONE_WITH_LINK = 'peopleWithTheLink';
 export const ANYONE_IN_COMPANY = 'peopleInYourCompany';

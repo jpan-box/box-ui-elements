@@ -2,7 +2,7 @@ import * as React from 'react';
 import { screen, fireEvent } from '@testing-library/react';
 
 import { render } from '../../../test-utils/testing-library';
-import SidebarToggleButton from '..';
+import SidebarToggleButton from '../SidebarToggleButton';
 
 describe('components/sidebar-toggle-button/SidebarToggleButton', () => {
     test.each`

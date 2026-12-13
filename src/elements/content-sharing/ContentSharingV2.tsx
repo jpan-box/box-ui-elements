@@ -276,5 +276,4 @@ function ContentSharingV2({
     );
 }
 
-export { ContentSharingV2 as ContentSharingV2Component };
 export default withBlueprintAnimations(ContentSharingV2);

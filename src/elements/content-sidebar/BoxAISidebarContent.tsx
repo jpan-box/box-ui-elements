@@ -272,8 +272,6 @@ function BoxAISidebarContent(
     );
 }
 
-export { BoxAISidebarContent as BoxAISidebarComponent };
-
 const BoxAISidebarContentDefaultExport: typeof withAPIContext = flow([
     withLogger(ORIGIN_BOXAI_SIDEBAR),
     withErrorBoundary(ORIGIN_BOXAI_SIDEBAR),

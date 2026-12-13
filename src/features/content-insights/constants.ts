@@ -39,22 +39,3 @@ export const PRESET_TIMES = Object.freeze({
     ONE_YEAR,
     TWO_YEARS,
 });
-
-export const PRESET_TO_TIMESTAMPS_MAP = {
-    [PERIOD.WEEK]: {
-        currentPeriod: PRESET_TIMES.ONE_WEEK,
-        previousPeriod: PRESET_TIMES.TWO_WEEKS,
-    },
-    [PERIOD.MONTH]: {
-        currentPeriod: PRESET_TIMES.ONE_MONTH,
-        previousPeriod: PRESET_TIMES.TWO_MONTHS,
-    },
-    [PERIOD.THREEMONTHS]: {
-        currentPeriod: PRESET_TIMES.THREE_MONTHS,
-        previousPeriod: PRESET_TIMES.SIX_MONTHS,
-    },
-    [PERIOD.YEAR]: {
-        currentPeriod: PRESET_TIMES.ONE_YEAR,
-        previousPeriod: PRESET_TIMES.TWO_YEARS,
-    },
-} as const;

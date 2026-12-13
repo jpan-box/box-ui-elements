@@ -46,5 +46,4 @@ const SearchActions = ({ hasSubmitAction, intl, onClear }: SearchActionsProps) =
     );
 };
 
-export { SearchActions as SearchActionsBase };
 export default makeLoadable(injectIntl(SearchActions));

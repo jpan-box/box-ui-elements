@@ -138,5 +138,4 @@ class CustomInstanceNewField extends React.PureComponent<Props, State> {
     }
 }
 
-export { CustomInstanceNewField as CustomInstanceNewFieldBase };
 export default injectIntl(CustomInstanceNewField);

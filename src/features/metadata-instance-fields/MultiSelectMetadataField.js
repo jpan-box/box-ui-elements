@@ -68,5 +68,4 @@ const MultiSelectMetadataField = ({
     );
 };
 
-export { MultiSelectMetadataField as MultiSelectMetadataFieldBase };
 export default MultiSelectMetadataField;

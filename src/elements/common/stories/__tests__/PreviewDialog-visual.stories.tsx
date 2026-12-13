@@ -2,7 +2,7 @@ import * as React from 'react';
 import { useArgs } from 'storybook/preview-api';
 import { expect, screen, userEvent, within } from 'storybook/test';
 import { Button } from '@box/blueprint-web';
-import PreviewDialog from '../../preview-dialog';
+import PreviewDialog from '../../preview-dialog/PreviewDialog';
 
 import { addRootElement } from '../../../../utils/storybook';
 
